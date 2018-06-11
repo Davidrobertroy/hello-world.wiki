@@ -1,0 +1,3 @@
+The colonial f### ## ## antasy serves as a nice commentary of Westworld itself, an adult playground created to entertain the wealthy, at the expense of the long-suffering and dehumanized inhabitants.
+
+But as apt as the metaphor is, it’s amusing to think about how little demand there would be for a park like this. Big game hunting without the trophies? What’s the point? Not to mention, the uncomfortable racial undertones. The Raj has a very niche appeal indeed, and would surely be packed with sunburnt, aging Brexiteers, brandishing copies of The Daily Mail and fervently discussing the royal wedding, rather than the hot twosome we see here.
